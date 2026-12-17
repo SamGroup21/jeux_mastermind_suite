@@ -1,6 +1,6 @@
 from random import *
 import time
-import MASTERMIND_inverse.MMia as MMia
+import MMia
 
 
 def testerCombinaison(combinaison, secret):
